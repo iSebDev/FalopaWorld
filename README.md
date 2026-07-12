@@ -34,3 +34,21 @@ The goal of this project is to create a flexible foundation for a future 2D expl
 ### 🌎 Procedural World
 
 The terrain is generated using multiple noise layers:
+
+---
+
+## 🙏 Credits
+
+### Perlin Noise Implementation
+
+This project uses a Perlin Noise implementation created by **eevee**.
+
+Original source:
+
+🔗 https://gist.github.com/eevee/26f547457522755cb1fb8739d0ea89a1
+
+Credits:
+- Author: **eevee**
+- License: **ISC**
+
+The `PerlinNoiseFactory` implementation is used as the foundation for the procedural terrain generation system in FalopaWorld.
