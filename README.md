@@ -10,6 +10,9 @@
   Procedural 2D world generator built with Python and Pygame.
 </p>
 
+<img width="1272" height="714" alt="image" src="https://github.com/user-attachments/assets/8f88a1ca-c69e-446e-baae-61a5bbe43fb1" />
+
+
 ---
 
 ## 🌱 About
